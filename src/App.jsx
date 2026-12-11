@@ -1,9 +1,9 @@
 import viteLogo from '/vite.svg';
 import { Routes,Route } from 'react-router-dom';
-import Home from './pages/home';
-import Sobrenosotros from './pages/sobrenosotros';
+import Home from './pages/Home';
+import Sobrenosotros from './pages/Sobrenosotros';
 import Productos from './pages/Productos';
-import Navbar from './componentes/navbar';
+import Navbar from './componentes/Navbar';
 function App() {
   return(
     <>
