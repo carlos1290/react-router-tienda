@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="titulo-audio">
+  <title id="titulo-audio">Parlante portátil de color verde azulado</title>
+  <rect width="600" height="400" fill="#d9ece7"/>
+  <circle cx="300" cy="200" r="138" fill="#0f6b5f" opacity=".10"/>
+  <circle cx="300" cy="200" r="98" fill="#0f6b5f" opacity=".08"/>
+  <rect x="222" y="96" width="156" height="208" rx="44" fill="#0f6b5f"/>
+  <circle cx="300" cy="176" r="48" fill="#f7f4ee"/>
+  <circle cx="300" cy="176" r="26" fill="#0a4f46"/>
+  <circle cx="300" cy="176" r="9" fill="#d9ece7"/>
+  <rect x="266" y="256" width="68" height="9" rx="4.5" fill="#d9ece7"/>
+  <path d="M132 204c14-38 44-62 84-66" stroke="#0f6b5f" stroke-width="7" fill="none" stroke-linecap="round" opacity=".45"/>
+  <path d="M468 204c-14-38-44-62-84-66" stroke="#0f6b5f" stroke-width="7" fill="none" stroke-linecap="round" opacity=".45"/>
+  <path d="M104 232c10-50 44-86 94-100" stroke="#0f6b5f" stroke-width="5" fill="none" stroke-linecap="round" opacity=".22"/>
+  <path d="M496 232c-10-50-44-86-94-100" stroke="#0f6b5f" stroke-width="5" fill="none" stroke-linecap="round" opacity=".22"/>
+</svg>

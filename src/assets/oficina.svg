@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="titulo-oficina">
+  <title id="titulo-oficina">Cuaderno abierto y lápiz sobre un fondo azul</title>
+  <rect width="600" height="400" fill="#dde7f2"/>
+  <circle cx="300" cy="200" r="140" fill="#2f5d8a" opacity=".08"/>
+  <rect x="172" y="82" width="236" height="236" rx="18" fill="#2f5d8a"/>
+  <rect x="192" y="102" width="196" height="196" rx="8" fill="#f7f4ee"/>
+  <path d="M222 146h136M222 176h136M222 206h88" stroke="#9db6cc" stroke-width="9" stroke-linecap="round"/>
+  <path d="M222 252h58" stroke="#c97b4a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M414 92l44 44-118 118-52 10 10-52z" fill="#e0a23c"/>
+  <path d="M414 92l44 44-22 22-44-44z" fill="#f0c987"/>
+  <path d="M288 264l10-52 42 42z" fill="#f7f4ee"/>
+</svg>

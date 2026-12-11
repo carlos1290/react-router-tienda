@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="titulo-hogar">
+  <title id="titulo-hogar">Lámpara de mesa con pantalla cálida</title>
+  <rect width="600" height="400" fill="#f3e3d3"/>
+  <circle cx="300" cy="190" r="132" fill="#c97b4a" opacity=".12"/>
+  <path d="M300 74v58" stroke="#6b4b3e" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="300" cy="70" r="12" fill="#6b4b3e"/>
+  <path d="M232 132h136l-26 92H258z" fill="#c97b4a"/>
+  <path d="M258 224h84" stroke="#a85f33" stroke-width="7" stroke-linecap="round"/>
+  <path d="M300 224v78" stroke="#6b4b3e" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="300" cy="310" rx="74" ry="14" fill="#6b4b3e" opacity=".18"/>
+  <ellipse cx="300" cy="304" rx="58" ry="10" fill="#6b4b3e"/>
+  <path d="M284 196h32" stroke="#f3e3d3" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+</svg>
