@@ -7,6 +7,8 @@ en un callejón sin salida.
 
 🌐 **Demo en vivo:** <https://carlos1290.github.io/react-router-tienda/>
 
+![Home de la tienda ficticia](docs/captura-home.jpg)
+
 ## Qué incluye
 
 - **Catálogo de 8 productos** en 4 categorías (Audio, Hogar, Oficina,
