@@ -1,3 +1,4 @@
+import PropTypes from 'prop-types'
 import { Link } from 'react-router-dom'
 import { formatearPrecio } from '../data/productos'
 
@@ -21,4 +22,15 @@ export default function ProductoCard({ producto }) {
       </Link>
     </article>
   )
+}
+
+ProductoCard.propTypes = {
+  producto: PropTypes.shape({
+    id: PropTypes.string.isRequired,
+    nombre: PropTypes.string.isRequired,
+    categoria: PropTypes.string.isRequired,
+    resumen: PropTypes.string.isRequired,
+    precio: PropTypes.number.isRequired,
+    imagen: PropTypes.string.isRequired,
+  }).isRequired,
 }
