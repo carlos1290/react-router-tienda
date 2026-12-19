@@ -41,8 +41,8 @@ en un callejón sin salida.
 | Capa | Tecnología |
 | --- | --- |
 | Framework | React 18.3 |
-| Routing | React Router 6.26 (data router con `createBrowserRouter`) |
-| Build / dev server | Vite 5 con `@vitejs/plugin-react-swc` |
+| Routing | React Router 7.18 (data router con `createBrowserRouter`) |
+| Build / dev server | Vite 8 con `@vitejs/plugin-react-swc` |
 | Tests | Vitest + React Testing Library + jest-dom |
 | Calidad | ESLint (react, react-hooks, react-refresh) |
 | Deploy | GitHub Actions → GitHub Pages |
